@@ -1,1 +1,1 @@
-Welcome to the Man-in-the-Middle wiki!
+For documentation, see [README](https://github.com/dangkyokhoang/Man-in-the-Middle).
